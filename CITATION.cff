@@ -1,0 +1,16 @@
+﻿cff-version: 1.2.0
+message: If you use this work, cite the paper and the archived version.
+title: "The Cost of Certifying Ensemble Reliability under Dependent Failures"
+authors:
+  - family-names: Liu
+    given-names: Xiaoan
+    orcid: "https://orcid.org/0009-0009-2516-7476"
+    affiliation: "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
+  - family-names: Xu
+    given-names: Yuemin
+    orcid: "https://orcid.org/0009-0000-3779-1772"
+    affiliation: "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
+year: 2026
+version: "1.0.0"
+repository-code: "https://github.com/starlight334/ensemble-reliability"
+license: CC-BY-4.0
