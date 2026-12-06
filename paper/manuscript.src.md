@@ -645,7 +645,13 @@ Let $P$ be the source law, $Q$ the target law, and suppose the total-variation d
 
 *Proof.* (i) is the TV Lipschitz bound. For (ii), $p_{S^\star}^+\le p_T^+$, so $Q(S^\star)\le p_{S^\star}^+ +\delta\le p_T^+ +\delta\le Q(T)+2\delta$. The dominance conditions add and subtract $\delta$. $\square$
 
-The factor $2$ is the price of not knowing the target law. The theorem does not estimate $\delta$, identify the target, handle group-conditional or covariate shift, or give a sharp target interval.
+The factor $2$ is the price of not knowing the target law, and on the upper side it is the whole price: the bound in (i) is attained, so no sharper statement is available without further assumptions. On the lower side the same bound is loose whenever the source lower endpoint sits below $\delta$, because the target probability cannot fall below zero. Writing $L$ and $U$ for the source endpoints of the all-fail target, the honest target range under a total-variation shift of at most $\delta$ is exactly
+
+$$\big[\max(0,\,L-\delta),\ U+\delta\big],$$
+
+and both endpoints are attained. That is a computation, not an estimate: form one linear program over the source law $p$, the target law $p'$ and slacks $z\ge|p-p'|$, constrain the source to the observed marginals, tie the two laws by $\sum_i z_i\le 2\delta$, and optimise the target entry of $p'$. Over 100 randomly drawn sources and four values of $\delta$ the computed range matched the closed form to $10^{-12}$ in every case, and the unclipped lower endpoint was strict in 35 of the 100. [[prov:claim_66cd1e62ac7a]]
+
+The theorem does not estimate $\delta$, identify the target, or handle group-conditional or covariate shift. It prices a shift that is already known up to total variation, and it says that the price is exact.
 
 ---
 
