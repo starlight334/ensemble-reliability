@@ -308,14 +308,14 @@ and both endpoints are sharp.
 
 $$
 \max_{0<q<1}\left(q-q^K\right)
-= q^\star-q^{\star K},
+= q^{*}-q^{* K},
 \qquad
-q^\star=K^{-1/(K-1)}.
+q^{*}=K^{-1/(K-1)}.
 $$
 
-For \(K=2\), \(q^\star=0.5\) and the value is \(0.25\); for \(K=10\), \(q^\star=0.7742636826811271\) and the value is \(0.6968373144130143\); for \(K=50\), \(q^\star=0.9232666380908421\) and the value is \(0.9048013053290251\). As \(K\) grows, \(q^\star\to1\): rare failures never maximize the value of the second moment.
+For \(K=2\), \(q^{*}=0.5\) and the value is \(0.25\); for \(K=10\), \(q^{*}=0.7742636826811271\) and the value is \(0.6968373144130143\); for \(K=50\), \(q^{*}=0.9232666380908421\) and the value is \(0.9048013053290251\). As \(K\) grows, \(q^{*}\to1\): rare failures never maximize the value of the second moment.
 
-*Proof.* Containment is immediate because the observed moments are the same. The one-moment interval has width \(q-q^K\). Differentiating \(q-q^K\) gives \(1-Kq^{K-1}=0\), hence \(q^\star=K^{-1/(K-1)}\); the second derivative is \(-K(K-1)q^{K-2}<0\), so this is the maximum. At \(s=q^2\) the law is degenerate at \(q\); at \(s=q\) it is Bernoulli. $\square$
+*Proof.* Containment is immediate because the observed moments are the same. The one-moment interval has width \(q-q^K\). Differentiating \(q-q^K\) gives \(1-Kq^{K-1}=0\), hence \(q^{*}=K^{-1/(K-1)}\); the second derivative is \(-K(K-1)q^{K-2}<0\), so this is the maximum. At \(s=q^2\) the law is degenerate at \(q\); at \(s=q\) it is Bernoulli. $\square$
 
 **Lemma 10.2.1 (monotonicity of the two-moment endpoints).** Fix \(q\) and put \(x=(q-s)/(1-q)\in[0,q]\). The upper endpoint is
 $$
@@ -513,7 +513,7 @@ Also $\pi\le P_K$.
 **Corollary 13.1 (gap needed).** For a target floor mass $\pi_0>0$ with $q>\pi_0$ and $P_K\ge\pi_0$, the support gap certifies $\pi\ge\pi_0$ iff
 
 $$
-\delta\ge\delta^\star
+\delta\ge\delta^{*}
 =1-\left(\frac{P_K-\pi_0}{q-\pi_0}\right)^{1/(K-1)}.
 $$
 
@@ -532,7 +532,7 @@ $$
 B_j=\max\left(0,\ \frac{P_K-(1-\delta)^{K-j}P_j}{1-(1-\delta)^{K-j}}\right).
 $$
 
-Hence an optimal certificate uses only $j^\star=\arg\max_j B_j$; if moment $j$ costs $c_j$, the cost-effective choice is $j^\star=\arg\max_j B_j/c_j$. Adding a non-maximizing moment has zero marginal certificate value.
+Hence an optimal certificate uses only $j^{*}=\arg\max_j B_j$; if moment $j$ costs $c_j$, the cost-effective choice is $j^{*}=\arg\max_j B_j/c_j$. Adding a non-maximizing moment has zero marginal certificate value.
 
 This is the positive side of the cost ladder: for the floor target, active certification is a ranking problem, not a subset-selection problem.
 
@@ -581,17 +581,17 @@ Both have $p_U=\delta$. Under $a^{(0)}$, $p_S=p_T=0$; under $a^{(1)}$, $p_S=\var
 
 **Theorem 19 (all candidate marginals are necessary).** Let $K\ge2$, $1\le r\le K-2$, and let $C$ be the number of (r+1)-subsets. Exact selection is identified for every compatible law if and only if all $C$ candidate marginals $p_S$ are observed.
 
-*Proof.* Sufficiency is immediate. For necessity, let $S$ be unobserved and start at the uniform atom law $a^\star=2^{-K}\mathbf 1$, where all candidates tie. The vectors $e_U$ are rows of the Boolean zeta matrix, which is invertible. Let $\mathcal F$ contain $e_U$ for every observed $U$, $e_T$ for every candidate $T\ne S$, and $e_\varnothing$. There is $v$ with $\langle v,e_F\rangle=0$ for all $F\in\mathcal F$ and $\langle v,e_S\rangle=1$. For small $t>0$, $a^\pm=a^\star\pm t v$ are probability laws with the same observed marginals and the same risks for all $T\ne S$, but $p_S$ changes by $\pm t$. At $a^+$, $S$ is worst; at $a^-$, $S$ is uniquely best. The argmin differs. $\square$
+*Proof.* Sufficiency is immediate. For necessity, let $S$ be unobserved and start at the uniform atom law $a^{*}=2^{-K}\mathbf 1$, where all candidates tie. The vectors $e_U$ are rows of the Boolean zeta matrix, which is invertible. Let $\mathcal F$ contain $e_U$ for every observed $U$, $e_T$ for every candidate $T\ne S$, and $e_\varnothing$. There is $v$ with $\langle v,e_F\rangle=0$ for all $F\in\mathcal F$ and $\langle v,e_S\rangle=1$. For small $t>0$, $a^\pm=a^{*}\pm t v$ are probability laws with the same observed marginals and the same risks for all $T\ne S$, but $p_S$ changes by $\pm t$. At $a^+$, $S$ is worst; at $a^-$, $S$ is uniquely best. The argmin differs. $\square$
 
 **Corollary 19.1 (adaptive lower bound).** Any adaptive policy that guarantees the exact minimizer must query at least $C$ candidate marginals in the worst case. $C$ non-adaptive candidate queries suffice.
 
-*Proof.* The adversary answers every query as $a^\star$. After fewer than $C$ candidate queries, some $S$ is unqueried; the same $v$ gives two laws consistent with the entire transcript but with different minimizers. A correct policy would have to output both. $\square$
+*Proof.* The adversary answers every query as $a^{*}$. After fewer than $C$ candidate queries, some $S$ is unqueried; the same $v$ gives two laws consistent with the entire transcript but with different minimizers. A correct policy would have to output both. $\square$
 
 ### 7.3 Symmetry buys observations back
 
 **Theorem 20 (symmetry orbit count).** Let $G\le S_K$ act on candidates and let $\mathcal P_G$ be the $G$-invariant laws. Let $N_G$ be the number of $G$-orbits of candidate subsets. If observations are orbit-closed, then for $N_G\ge2$, the argmin set is identified for every law in $\mathcal P_G$ iff at least one candidate marginal per orbit is observed; the minimal number is $N_G$. If $N_G=1$, every candidate has the same risk, the argmin set is the whole candidate set, and zero observations suffice.
 
-*Proof.* Sufficiency follows from invariance. For necessity, let $E_O=\sum_{S\in O}e_S$ be the orbit-sum functional. Distinct orbit sums are independent. If orbit $O$ is unobserved, choose $v$ with $\langle v,E_O\rangle=1$ and zero on the other observed/other-orbit sums and on $e_\varnothing$; average over $G$. For small $t$, the $G$-invariant laws $a^\star\pm t\bar v$ have the same observations but different argmins. $\square$
+*Proof.* Sufficiency follows from invariance. For necessity, let $E_O=\sum_{S\in O}e_S$ be the orbit-sum functional. Distinct orbit sums are independent. If orbit $O$ is unobserved, choose $v$ with $\langle v,E_O\rangle=1$ and zero on the other observed/other-orbit sums and on $e_\varnothing$; average over $G$. For small $t$, the $G$-invariant laws $a^{*}\pm t\bar v$ have the same observations but different argmins. $\square$
 
 Full exchangeability gives $N_G=1$ and trivial selection. The trivial group gives $N_G=C$ and recovers Theorem 19.
 
@@ -601,12 +601,12 @@ Full exchangeability gives $N_G=1$ and trivial selection. The trivial group give
 The exact possibly-optimal set is
 
 $$
-\mathcal S^\star=\left\{S:\ \exists a\in\mathcal P_r\text{ with }a_S\le a_{S'}\text{ for every feasible }S'\right\}.
+\mathcal S^{*}=\left\{S:\ \exists a\in\mathcal P_r\text{ with }a_S\le a_{S'}\text{ for every feasible }S'\right\}.
 $$
 
-**Proposition 21 (membership LP).** For each fixed $S$, membership $S\in\mathcal S^\star$ is a linear feasibility problem, hence decidable by one LP. The interval relaxation $\underline p_S\le\min_{S'}\overline p_{S'}$ is necessary but not sufficient: the bounds may be attained at different laws.
+**Proposition 21 (membership LP).** For each fixed $S$, membership $S\in\mathcal S^{*}$ is a linear feasibility problem, hence decidable by one LP. The interval relaxation $\underline p_S\le\min_{S'}\overline p_{S'}$ is necessary but not sufficient: the bounds may be attained at different laws.
 
-The operational reading: a low-order selector should output $\mathcal S^\star$, not a single subset.
+The operational reading: a low-order selector should output $\mathcal S^{*}$, not a single subset.
 
 **Theorem 22 (budgeted selection remains non-identifiable).** Fix $K\ge4$, $1\le r\le K-2$, costs $c_S>0$, and a budget $B$. If at least two candidates are budget-feasible, there are two laws with identical $r$-order marginals but different budget-optimal subsets.
 
@@ -614,7 +614,7 @@ The operational reading: a low-order selector should output $\mathcal S^\star$, 
 
 A numerical illustration ($K=4,r=2$, seed 1) shows the exact set has three triples while the interval relaxation accepts four; the extra triple $(0,1,3)$ is interval-only. The smallest competitor upper bound is $0.061991516$, below the extra triple’s true risk $0.120758599$, so the interval test passes even though no compatible law makes it optimal. This is one illustration, not a theorem (Appendix B).
 
-Budgets can expand the candidate set. With illustrative costs, the budgeted exact set at $B=1.5$ includes $(0,1,3)$ but not $(0,1,2)$; at $B=3.0$ the exact set returns to the unconstrained three triples. Thus $\mathcal S_B^\star$ is not monotone in $B$, and a budgeted selector cannot be built by filtering the full-budget set (Appendix B).
+Budgets can expand the candidate set. With illustrative costs, the budgeted exact set at $B=1.5$ includes $(0,1,3)$ but not $(0,1,2)$; at $B=3.0$ the exact set returns to the unconstrained three triples. Thus $\mathcal S_B^{*}$ is not monotone in $B$, and a budgeted selector cannot be built by filtering the full-budget set (Appendix B).
 
 Active observation has the same target dependence. In the seed-1 law, observing any single triple leaves the exact set at three; observing $(0,2,3)$ lowers the all-fail width from $0.071320655$ to $0.022559122$, while observing $(0,1,3)$ leaves the width unchanged. The all-fail event drives the width to zero but leaves the exact set at three. Shrinking a risk interval and shrinking a candidate set are different objectives (Appendix B).
 
@@ -625,15 +625,15 @@ The results so far are for a fixed population. A deployed population may differ.
 
 Let $P$ be the source law, $Q$ the target law, and suppose the total-variation distance between them is at most $\delta$. For every candidate $S$, $|P(S)-Q(S)|\le\delta$.
 
-**Theorem 23 (TV-shift regret bound).** Let $[p_S^-,p_S^+]$ be the source interval for candidate $S$, and let $S^\star$ be a candidate with the smallest source upper endpoint $p_S^+$. Then:
+**Theorem 23 (TV-shift regret bound).** Let $[p_S^-,p_S^+]$ be the source interval for candidate $S$, and let $S^{*}$ be a candidate with the smallest source upper endpoint $p_S^+$. Then:
 
 (i) $Q(S)\in[p_S^- -\delta,\ p_S^+ +\delta]$ for every candidate $S$;
 
-(ii) $Q(S^\star)\le\min_T Q(T)+2\delta$;
+(ii) $Q(S^{*})\le\min_T Q(T)+2\delta$;
 
 (iii) if $p_S^+ +\delta<\min_{T\ne S}(p_T^- -\delta)$, then $S$ is the unique target-optimal candidate; if $p_S^- -\delta>\min_T(p_T^+ +\delta)$, then $S$ cannot be target-optimal.
 
-*Proof.* (i) is the TV Lipschitz bound. For (ii), $p_{S^\star}^+\le p_T^+$, so $Q(S^\star)\le p_{S^\star}^+ +\delta\le p_T^+ +\delta\le Q(T)+2\delta$. The dominance conditions add and subtract $\delta$. $\square$
+*Proof.* (i) is the TV Lipschitz bound. For (ii), $p_{S^{*}}^+\le p_T^+$, so $Q(S^{*})\le p_{S^{*}}^+ +\delta\le p_T^+ +\delta\le Q(T)+2\delta$. The dominance conditions add and subtract $\delta$. $\square$
 
 The factor $2$ is the price of not knowing the target law, and on the upper side it is the whole price: the bound in (i) is attained, so no sharper statement is available without further assumptions. On the lower side the same bound is loose whenever the source lower endpoint sits below $\delta$, because the target probability cannot fall below zero. Writing $L$ and $U$ for the source endpoints of the all-fail target, the honest target range under a total-variation shift of at most $\delta$ is exactly
 
@@ -669,6 +669,20 @@ Two details matter for this to work. The box is built only on the non-redundant 
 **What the tighter box is worth.** Same setting as above, 300 replicates instead of 600, $n=400$, nominal level $0.05$: the median certified width falls from $0.241980$ with Bonferroni to $0.195510$ with the bootstrap box, a ratio of $0.807962$, about one fifth narrower. Coverage is $1.000000$ and $0.996667$ respectively, both above $0.95$. The median calibrated radius is $0.039208$. So a fifth of the certificate width at this sample size was the price of dividing $\alpha$ evenly, not the price of not knowing the law.
 
 **A failed first attempt, recorded because it is instructive.** The first version built the box on all cells including the redundant one and repaired inconsistency by rescaling each marginal. Some replicates ended with the repaired upper bounds at $1$ for every cell of a marginal, so the box collapsed to the whole simplex and the certified width jumped to $0.921375$, nearly four times the Bonferroni width and in the wrong direction. The moral is that a box carries a feasibility structure, and a repair step that ignores it can destroy the very thing being measured.
+
+**Order, or more cases?** The two ways to narrow a certificate meet at a computable point. At order $r$ the width separates into a population gap and a sampling term,
+
+$$W_r(n) = g_r + \frac{c_r}{\sqrt n} + o(n^{-1/2}),$$
+
+where $g_r$ is the width with exact marginals and $c_r$ is set by the number of cells the box must cover. A higher order lowers $g_r$ and raises $c_r$, since more cells must be covered at once. Setting $W_r(n) = W_{r'}(n)$ for $s > r$ gives
+
+$$n^{*} = \left(\frac{c_{s} - c_r}{g_r - g_{s}}\right)^2 .$$
+
+Below $n^{*}$ an extra hundred cases buys more than an extra order; above it the ordering reverses, and the reversal is permanent because the gap difference does not shrink.
+
+**The numbers for three binary members.** With the all-fail target, $g_1 = 0.154200$ and $g_2 = 0.017646$, while $c_1 = 0.956480$ and $c_2 = 1.681240$. The crossing is at $28$ cases, which is smaller than the sample sizes at which anyone would report a certificate. Measured widths confirm the ordering above it: at $800$ cases the first order gives $0.191500$ and the second gives $0.078781$, and at twice the crossing the same ordering holds ($0.247222$ against $0.175000$). The $1/\sqrt n$ form is a large-sample statement, and it fails at the low end: at $14$ cases the measured second-order width is $0.412500$, well below the $0.467$ the fit predicts, because the box is then wide enough that both widths approach the trivial range and the gap difference stops mattering.
+
+**Reading.** The decision rule is cheap to apply: estimate $g_r$ by solving the linear program at the reported rates, estimate $c_r$ from the box, and compare against the sample size in hand. If $n < n^{*}$, spend on cases; if $n > n^{*}$, spend on the report. The rule also says when neither works: when $g_r = g_{s}$ for every order up to the top, the gap does not close and the only useful purchase is the top order itself.
 
 **Does the gain survive more cases?** A single sample size cannot say, and the interesting failure mode is a saving that vanishes exactly when the interval is worth quoting. Table 1 repeats the comparison at three sample sizes, with the same members and reports.
 
@@ -724,7 +738,7 @@ The proofs of Theorems 1, 4, 5, 6, 7, 10, 11, 13, 14, 17, 18, 19, 20, and 23 are
 
 **A.1 The alternating vector at $K=4$.** The vector is $+1$ on the full set, $-1$ on triples, $+1$ on pairs, $-1$ on singletons, $+1$ on the empty set. For the uniform atom law and $\varepsilon=0.01$, the top atom moves from $0.0625$ to $0.0725$, while every proper marginal is unchanged and the minimum atom remains $0.0525$.
 
-**A.2 The selection perturbation.** The uniform law $a^\star=2^{-K}\mathbf 1$ makes all candidates tie. The perturbation $v$ is chosen to vanish on every observed candidate, every other candidate, and the total mass, while pairing with the unobserved candidate. The two laws $a^\star\pm tv$ have the same observations and different argmins. This is the common engine behind Theorems 17–19 and Corollary 19.1.
+**A.2 The selection perturbation.** The uniform law $a^{*}=2^{-K}\mathbf 1$ makes all candidates tie. The perturbation $v$ is chosen to vanish on every observed candidate, every other candidate, and the total mass, while pairing with the unobserved candidate. The two laws $a^{*}\pm tv$ have the same observations and different argmins. This is the common engine behind Theorems 17–19 and Corollary 19.1.
 
 
 ## Appendix B. Numerical illustrations and provenance
