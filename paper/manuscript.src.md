@@ -6,7 +6,6 @@ School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China
 
 Correspondence: jizhuwodeshe@163.com
 
----
 
 ## Abstract
 
@@ -14,7 +13,6 @@ Ensembles are often justified by marginal accuracy or by the observation that tw
 
 **Keywords:** ensemble reliability; dependent failures; partial identification; tail geometry; selection; adaptive certification; distribution shift.
 
----
 
 ## 1. Introduction
 
@@ -42,7 +40,6 @@ The interval logic is the partial-identification logic of Fréchet and Hoeffding
 
 The paper is deliberately narrow. It does not propose a new ensemble architecture, a new diversity index, or a universal decay law. It characterizes what low-order error data can and cannot certify, and it prices the observations that close the gap.
 
----
 
 ## 2. Setting and notation
 
@@ -81,7 +78,6 @@ Two targets recur.
 
 The first target is a single coordinate. The second is an argmin over $C$ coordinates, where $C$ is the number of (r+1)-subsets. The difference in information cost between them is the main theme.
 
----
 
 ## 3. The sharp interval is a linear program
 
@@ -130,7 +126,6 @@ $$
 
 The interval is sharp. Its width can be positive: all pairwise common-failure rates can be known while the triple-failure rate is not.
 
----
 
 ## 4. Low-order insufficiency
 
@@ -209,7 +204,6 @@ and its width is exactly $A_++A_-$.
 
 The decision consequence is direct. If the interval crosses a threshold, no rule based on proper marginals can certify deploy or reject. The audit must observe the top event or impose a structural assumption that removes one side of the alternating direction.
 
----
 
 ## 5. Exchangeable tail geometry
 
@@ -501,7 +495,6 @@ $$
 
 The cap result has a concrete lesson: the cap boundary $t$ enters the extremal support. A full-cap law is not the worst case. The proof is a dual certificate; the numerical scan is only a check (Appendix B).
 
----
 
 ## 6. Floor certificates and the single-moment rule
 
@@ -543,7 +536,6 @@ Hence an optimal certificate uses only $j^\star=\arg\max_j B_j$; if moment $j$ c
 
 This is the positive side of the cost ladder: for the floor target, active certification is a ranking problem, not a subset-selection problem.
 
----
 
 ## 7. Selection is maximally expensive
 
@@ -603,7 +595,6 @@ Both have $p_U=\delta$. Under $a^{(0)}$, $p_S=p_T=0$; under $a^{(1)}$, $p_S=\var
 
 Full exchangeability gives $N_G=1$ and trivial selection. The trivial group gives $N_G=C$ and recovers Theorem 19.
 
----
 
 ## 8. Candidate sets, budgets, and active observation
 
@@ -627,7 +618,6 @@ Budgets can expand the candidate set. With illustrative costs, the budgeted exac
 
 Active observation has the same target dependence. In the seed-1 law, observing any single triple leaves the exact set at three; observing $(0,2,3)$ lowers the all-fail width from $0.071320655$ to $0.022559122$, while observing $(0,1,3)$ leaves the width unchanged. The all-fail event drives the width to zero but leaves the exact set at three. Shrinking a risk interval and shrinking a candidate set are different objectives (Appendix B).
 
----
 
 ## 9. Distribution shift
 
@@ -653,7 +643,6 @@ and both endpoints are attained. That is a computation, not an estimate: form on
 
 The theorem does not estimate $\delta$, identify the target, or handle group-conditional or covariate shift. It prices a shift that is already known up to total variation, and it says that the price is exact.
 
----
 
 ## 10. Finite samples: from a population interval to a statement about data
 
@@ -677,13 +666,12 @@ A replacement that needs no modelling. Resample the reported cell counts, recomp
 
 Two details matter for this to work. The box is built only on the non-redundant cells of each marginal: within one marginal the cells sum to one, so one cell is implied by the others, and the implied cell absorbs any slack. Constraining the redundant cell too forces an extra inequality that the data cannot satisfy, and the repair that follows drives cells to the extreme of their range. The box enters the linear program as inequalities only; adding the reported value back as an equality pins every cell and makes the box do nothing.
 
-**What the tighter box is worth.** Same setting as above, 300 replicates instead of 600, $n=400$, nominal level $0.05$: the median certified width falls from $0.241980$ with Bonferroni to $0.195510$ with the bootstrap box, a ratio of $0.807962$, about one fifth narrower. Coverage is $1.000000$ and $0.996667$ respectively, both above $0.95$. The median calibrated radius is $0.039208$. So a fifth of the certificate width at this sample size was the price of dividing $\alpha$ evenly, not the price of not knowing the law. [[prov:claim_96aae55ea47f]]
+**What the tighter box is worth.** Same setting as above, 300 replicates instead of 600, $n=400$, nominal level $0.05$: the median certified width falls from $0.241980$ with Bonferroni to $0.195510$ with the bootstrap box, a ratio of $0.807962$, about one fifth narrower. Coverage is $1.000000$ and $0.996667$ respectively, both above $0.95$. The median calibrated radius is $0.039208$. So a fifth of the certificate width at this sample size was the price of dividing $\alpha$ evenly, not the price of not knowing the law.
 
 **A failed first attempt, recorded because it is instructive.** The first version built the box on all cells including the redundant one and repaired inconsistency by rescaling each marginal. Some replicates ended with the repaired upper bounds at $1$ for every cell of a marginal, so the box collapsed to the whole simplex and the certified width jumped to $0.921375$, nearly four times the Bonferroni width and in the wrong direction. The moral is that a box carries a feasibility structure, and a repair step that ignores it can destroy the very thing being measured.
 
-**Reported frequencies are not the only input.** The recipe needs the counts, not just the rates, to form either box; a report that gives rates to two decimals and no sample size cannot be turned into a coverage statement. Section 15 of the companion paper measures the same comparison on six real cohorts and finds the ratio of the two widths crossing one, which is the point at which collecting more cases stops helping and collecting a higher order starts. [[prov:claim_c7da7ed1da11]]
+**Reported frequencies are not the only input.** The recipe needs the counts, not just the rates, to form either box; a report that gives rates to two decimals and no sample size cannot be turned into a coverage statement. Section 15 of the companion paper measures the same comparison on six real cohorts and finds the ratio of the two widths crossing one, which is the point at which collecting more cases stops helping and collecting a higher order starts.
 
----
 ## 11. What is and is not proved
 
 | Object | Information needed | Result |
@@ -708,7 +696,6 @@ Two details matter for this to work. The box is built only on the non-redundant 
 - Distribution shift beyond total variation: estimating $\delta$, sharp target intervals, group-conditional or covariate shift, and shift-aware active observation.
 - Any universal decay law.
 
----
 
 ## 12. Discussion
 
@@ -718,7 +705,6 @@ The negative results are as important as the positive ones. Low-order diversity 
 
 The paper's limits are deliberate. The interval is a population object. The law class is finite and binary. The selection results are about exact certification, not about the best approximate decision with a fixed budget. The shift result is a Lipschitz certificate, not a theory of how the target differs. Each of these is a direction for further work, not a hidden assumption.
 
----
 
 ## Appendix A. Proof notes
 
@@ -728,7 +714,6 @@ The proofs of Theorems 1, 4, 5, 6, 7, 10, 11, 13, 14, 17, 18, 19, 20, and 23 are
 
 **A.2 The selection perturbation.** The uniform law $a^\star=2^{-K}\mathbf 1$ makes all candidates tie. The perturbation $v$ is chosen to vanish on every observed candidate, every other candidate, and the total mass, while pairing with the unobserved candidate. The two laws $a^\star\pm tv$ have the same observations and different argmins. This is the common engine behind Theorems 17–19 and Corollary 19.1.
 
----
 
 ## Appendix B. Numerical illustrations and provenance
 
@@ -751,7 +736,6 @@ All numerical illustrations in this paper are checks or examples, not empirical 
 
 The provenance ledger is the source of truth for the numbers. A number that is not in a receipt is not used as an empirical claim in this paper.
 
----
 
 ## References
 
