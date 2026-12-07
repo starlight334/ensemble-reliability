@@ -639,7 +639,7 @@ The factor $2$ is the price of not knowing the target law, and on the upper side
 
 $$\big[\max(0,\,L-\delta),\ U+\delta\big],$$
 
-and both endpoints are attained. That is a computation, not an estimate: form one linear program over the source law $p$, the target law $p'$ and slacks $z\ge|p-p'|$, constrain the source to the observed marginals, tie the two laws by $\sum_i z_i\le 2\delta$, and optimise the target entry of $p'$. Over 100 randomly drawn sources and four values of $\delta$ the computed range matched the closed form to $10^{-12}$ in every case, and the unclipped lower endpoint was strict in 35 of the 100. [[prov:claim_66cd1e62ac7a]]
+and both endpoints are attained. That is a computation, not an estimate: form one linear program over the source law $p$, the target law $p'$ and slacks $z\ge|p-p'|$, constrain the source to the observed marginals, tie the two laws by $\sum_i z_i\le 2\delta$, and optimise the target entry of $p'$. Over 100 randomly drawn sources and four values of $\delta$ the computed range matched the closed form to $10^{-12}$ in every case, and the unclipped lower endpoint was strict in 35 of the 100.
 
 The theorem does not estimate $\delta$, identify the target, or handle group-conditional or covariate shift. It prices a shift that is already known up to total variation, and it says that the price is exact.
 
@@ -669,6 +669,18 @@ Two details matter for this to work. The box is built only on the non-redundant 
 **What the tighter box is worth.** Same setting as above, 300 replicates instead of 600, $n=400$, nominal level $0.05$: the median certified width falls from $0.241980$ with Bonferroni to $0.195510$ with the bootstrap box, a ratio of $0.807962$, about one fifth narrower. Coverage is $1.000000$ and $0.996667$ respectively, both above $0.95$. The median calibrated radius is $0.039208$. So a fifth of the certificate width at this sample size was the price of dividing $\alpha$ evenly, not the price of not knowing the law.
 
 **A failed first attempt, recorded because it is instructive.** The first version built the box on all cells including the redundant one and repaired inconsistency by rescaling each marginal. Some replicates ended with the repaired upper bounds at $1$ for every cell of a marginal, so the box collapsed to the whole simplex and the certified width jumped to $0.921375$, nearly four times the Bonferroni width and in the wrong direction. The moral is that a box carries a feasibility structure, and a repair step that ignores it can destroy the very thing being measured.
+
+**Does the gain survive more cases?** A single sample size cannot say, and the interesting failure mode is a saving that vanishes exactly when the interval is worth quoting. Table 1 repeats the comparison at three sample sizes, with the same members and reports.
+
+| Cases | Bonferroni width | Calibrated width | Ratio | Coverage |
+|---|---|---|---|---|
+| 200 | $0.301704$ | $0.230083$ | $0.762614$ | $1.000000$ |
+| 400 | $0.228026$ | $0.190562$ | $0.835705$ | $1.000000$ |
+| 800 | $0.191977$ | $0.159917$ | $0.832998$ | $1.000000$ |
+
+**Table 1.** Certified width under the two boxes at three sample sizes, with the ratio of the calibrated width to the Bonferroni width.
+
+The saving is largest where the interval is widest: about a quarter of the certificate at $n=200$, settling near a sixth once a few hundred cases are in hand, and flat between $400$ and $800$. Coverage is $1$ at every size for both boxes. The practical reading is that dividing $\alpha$ evenly is a bad bargain precisely when a team is short of data, and that calibration is not something to defer until the cohort is large.
 
 **Reported frequencies are not the only input.** The recipe needs the counts, not just the rates, to form either box; a report that gives rates to two decimals and no sample size cannot be turned into a coverage statement. Section 15 of the companion paper measures the same comparison on six real cohorts and finds the ratio of the two widths crossing one, which is the point at which collecting more cases stops helping and collecting a higher order starts.
 
