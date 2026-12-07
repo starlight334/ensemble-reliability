@@ -684,7 +684,29 @@ Below $n^{*}$ an extra hundred cases buys more than an extra order; above it the
 
 **Reading.** The decision rule is cheap to apply: estimate $g_r$ by solving the linear program at the reported rates, estimate $c_r$ from the box, and compare against the sample size in hand. If $n < n^{*}$, spend on cases; if $n > n^{*}$, spend on the report. The rule also says when neither works: when $g_r = g_{s}$ for every order up to the top, the gap does not close and the only useful purchase is the top order itself.
 
-**Does the gain survive more cases?** A single sample size cannot say, and the interesting failure mode is a saving that vanishes exactly when the interval is worth quoting. Table 1 repeats the comparison at three sample sizes, with the same members and reports.
+**On three medical cohorts.** The rule says something specific about the ensembles that exist here, where four frozen models disagree on the same slides.
+
+| Cohort | Cases | All-fail | $g_1$ | $g_2$ | $g_3$ |
+|---|---|---|---|---|---|
+| colorectal A | $7180$ | $0.001114$ | $0.003621$ | $0.001811$ | $0.000139$ |
+| colorectal B | $9000$ | $0.005556$ | $0.013000$ | $0.007667$ | $0.001222$ |
+| patch collection | $7180$ | $0.005292$ | $0.015599$ | $0.009331$ | $0.001393$ |
+
+**Table 1.** Identification gap on three cohorts of four frozen models, at orders one, two and three.
+
+| Cohort | $W_1$ | $W_2$ | $W_3$ | $n^{*}$ |
+|---|---|---|---|---|
+| colorectal A | $0.005011$ | $0.004162$ | $0.004162$ | $2026$ |
+| colorectal B | $0.015401$ | $0.011564$ | $0.010728$ | $709$ |
+| patch collection | $0.018389$ | $0.013849$ | $0.011766$ | $545$ |
+
+**Table 2.** Certified width at the cohort's own sample size, and the crossing point between the first two orders.
+
+All three cohorts sit far past their crossing points, so at these sizes the second order is the better purchase, and the answer is not close: at six to ten thousand cases the crossing lies between five hundred and two thousand. The gaps fall by an order of magnitude per step, which is why the crossing is low. What the two tables then show is the ceiling. On the first cohort the third order buys nothing at all — the width is flat at $0.004162$ — because the gap it removes, $0.001811 \to 0.000139$, is smaller than the sampling term its four extra cells add. On the other two cohorts the third order still pays, but by eight and fifteen percent rather than by an order of magnitude.
+
+**So the practical rule has a top.** Past the crossing, a report is worth buying, but each further order buys less, and the sequence terminates on its own: the order at which the width stops falling is the order at which the sampling box, not the identification gap, sets the price. A team that wants to keep narrowing beyond that point is not choosing between two purchases any more; it has to buy cases.
+
+**Does the gain survive more cases?** A single sample size cannot say, and the interesting failure mode is a saving that vanishes exactly when the interval is worth quoting. Table 3 repeats the comparison at three sample sizes, with the same members and reports.
 
 | Cases | Bonferroni width | Calibrated width | Ratio | Coverage |
 |---|---|---|---|---|
@@ -692,7 +714,7 @@ Below $n^{*}$ an extra hundred cases buys more than an extra order; above it the
 | 400 | $0.228026$ | $0.190562$ | $0.835705$ | $1.000000$ |
 | 800 | $0.191977$ | $0.159917$ | $0.832998$ | $1.000000$ |
 
-**Table 1.** Certified width under the two boxes at three sample sizes, with the ratio of the calibrated width to the Bonferroni width.
+**Table 3.** Certified width under the two boxes at three sample sizes, with the ratio of the calibrated width to the Bonferroni width.
 
 The saving is largest where the interval is widest: about a quarter of the certificate at $n=200$, settling near a sixth once a few hundred cases are in hand, and flat between $400$ and $800$. Coverage is $1$ at every size for both boxes. The practical reading is that dividing $\alpha$ evenly is a bad bargain precisely when a team is short of data, and that calibration is not something to defer until the cohort is large.
 
