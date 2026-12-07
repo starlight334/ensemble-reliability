@@ -706,7 +706,19 @@ All three cohorts sit far past their crossing points, so at these sizes the seco
 
 **So the practical rule has a top.** Past the crossing, a report is worth buying, but each further order buys less, and the sequence terminates on its own: the order at which the width stops falling is the order at which the sampling box, not the identification gap, sets the price. A team that wants to keep narrowing beyond that point is not choosing between two purchases any more; it has to buy cases.
 
-**Does the gain survive more cases?** A single sample size cannot say, and the interesting failure mode is a saving that vanishes exactly when the interval is worth quoting. Table 3 repeats the comparison at three sample sizes, with the same members and reports.
+**The crossing is a forecast, so we tested it at another size.** Everything above is read off one sample size per cohort. Taken seriously, $n^{*}$ says what happens elsewhere: at two thousand cases the second order should be a near tie on the first cohort, whose crossing sits at $2026$, and clearly ahead on the other two. We measured it. One detail decides whether the test means anything: the two widths must be computed from the same draw. Drawing separately for each order puts two independent sampling errors into the difference, and at these sizes that noise is larger than the effect — the first version of this test produced gains that wandered between $-0.238$ and $+0.137$ with no order at all. Pairing the draws removes it.
+
+| Cohort | 1000 | 2000 | 4000 | 7180 | $n^{*}$ |
+|---|---|---|---|---|---|
+| colorectal A | $0.000000$ | $0.029019$ | $0.131237$ | $0.142564$ | $2026$ |
+| colorectal B | $0.060702$ | $0.123033$ | $0.190161$ | $0.215273$ | $709$ |
+| patch collection | $0.081322$ | $0.164608$ | $0.212185$ | $0.259819$ | $545$ |
+
+**Table 3.** Relative gain from the second order over the first, at four sample sizes, measured on paired draws.
+
+**What the test says.** Two things, one of which we had backwards. The gain *grows* with the sample size and is zero at the crossing — so more data does not make the second order less useful, it makes it more useful, because the box shrinks and the identification gap is all that is left. The measured crossing on the first cohort falls between one thousand and two thousand cases, against a formula that says $2026$: right to within a factor of two in $n$, which is the accuracy a two-term expansion should be trusted with, and no better. The other two cohorts are consistent with the same picture, both already well past their crossings at every size tested.
+
+**Does the gain survive more cases?** A single sample size cannot say, and the interesting failure mode is a saving that vanishes exactly when the interval is worth quoting. Table 4 repeats the comparison at three sample sizes, with the same members and reports.
 
 | Cases | Bonferroni width | Calibrated width | Ratio | Coverage |
 |---|---|---|---|---|
@@ -714,7 +726,7 @@ All three cohorts sit far past their crossing points, so at these sizes the seco
 | 400 | $0.228026$ | $0.190562$ | $0.835705$ | $1.000000$ |
 | 800 | $0.191977$ | $0.159917$ | $0.832998$ | $1.000000$ |
 
-**Table 3.** Certified width under the two boxes at three sample sizes, with the ratio of the calibrated width to the Bonferroni width.
+**Table 4.** Certified width under the two boxes at three sample sizes, with the ratio of the calibrated width to the Bonferroni width.
 
 The saving is largest where the interval is widest: about a quarter of the certificate at $n=200$, settling near a sixth once a few hundred cases are in hand, and flat between $400$ and $800$. Coverage is $1$ at every size for both boxes. The practical reading is that dividing $\alpha$ evenly is a bad bargain precisely when a team is short of data, and that calibration is not something to defer until the cohort is large.
 
