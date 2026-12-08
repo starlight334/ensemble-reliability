@@ -1,0 +1,7 @@
+{
+  "alpha": 0.05,
+  "d_values": [0.12, 0.15, 0.17],
+  "betas": [0.05, 0.01],
+  "rule": "q_hat - s_hat = mean(Y1*(1-Y2)) ~ Binomial(n,d)/n; separation iff n*d_hat > sqrt(2*n*log(4/alpha))",
+  "note": "Exact binomial design for q_lo > s_hi under independent duplicated labels; no real data."
+}

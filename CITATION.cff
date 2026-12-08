@@ -1,6 +1,14 @@
-﻿cff-version: 1.2.0
+cff-version: 1.2.0
 message: If you use this work, cite the paper and the archived version.
 title: "The Cost of Certifying Ensemble Reliability under Dependent Failures"
+abstract: >-
+  Low-order failure statistics do not identify the probability that every member of an
+  ensemble fails on the same case. We characterise the sharp interval as a linear
+  program, give closed forms for marginal-only observations and for three models with
+  pairwise statistics, prove that every proper marginal still leaves a non-trivial
+  interval, sharpen the exchangeable tail problem to a two-moment interval, show that
+  exact model selection requires every candidate marginal even for adaptive policies,
+  and add a total-variation shift bound and a finite-sample coverage layer.
 authors:
   - family-names: Liu
     given-names: Xiaoan
@@ -11,6 +19,13 @@ authors:
     orcid: "https://orcid.org/0009-0000-3779-1772"
     affiliation: "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
 year: 2026
-version: "1.0.0"
+version: "1.1.0"
 repository-code: "https://github.com/starlight334/ensemble-reliability"
 license: CC-BY-4.0
+keywords:
+  - ensemble reliability
+  - dependent failures
+  - partial identification
+  - tail geometry
+  - model selection
+  - distribution shift

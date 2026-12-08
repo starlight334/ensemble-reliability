@@ -1,32 +1,40 @@
-﻿# ensemble-reliability
+# ensemble-reliability
 
 Code and data for *The Cost of Certifying Ensemble Reliability under Dependent Failures*.
 
 The paper asks what a report of low-order failure statistics can certify about the
 probability that every member of an ensemble fails on the same case, and what the
-certification costs. The sharp bounds are linear programs; the report gives closed
-forms for marginal-only observations, a tail geometry under exchangeable latent
-failures, the cost of selection over candidate sets, a two-delta rate for
-distribution shift, and a finite-sample layer that turns the identification interval
-into an interval that covers with probability at least 1 - alpha.
+certification costs. The sharp bounds are linear programs over the joint error atoms;
+the paper gives closed forms for marginal-only observations and for three models with
+pairwise statistics, proves that observing every proper marginal still leaves a
+non-trivial interval, gives a sharp two-moment interval under an exchangeable latent
+failure model, proves that exact model selection needs every candidate marginal even
+for adaptive policies, and adds a total-variation shift layer plus a finite-sample
+layer that turns the identification interval into one that covers with probability at
+least 1 - alpha.
 
 ## Contents
 
 | Path | What it is |
 |---|---|
-| paper/manuscript.pdf | the paper |
-| paper/manuscript.docx | same, editable |
-| paper/manuscript.src.md | source, formulas in LaTeX |
-| erify/v75_finite_sample.py | finite-sample coverage study |
-| erify/out/v75.json | its output |
-| data/paperD_*.json | numerical illustrations from the research note |
+| `paper/manuscript.pdf` | the paper (25 pages) |
+| `paper/manuscript.docx` | same, editable |
+| `paper/manuscript.md` | source, formulas in LaTeX |
+| `paper/manuscript.src.md` | earlier source, kept for diffing |
+| `code/v75_finite_sample.py` | finite-sample coverage study |
+| `code/simplex.py` | small dense LP solver used by the study |
+| `data/v75.json` | output of the coverage study |
+| `data/paperD_*.json` | numerical illustrations quoted in Appendix B |
 
 ## Reproducing
 
-    python verify/v75_finite_sample.py
+```
+python code/v75_finite_sample.py
+```
 
-The script needs simplex.py from the observation-order-law repository; it is
-copied into erify/ here for that reason.
+The study needs only NumPy and SciPy and reports its own checks; it writes
+`data/v75.json`. The twelve numbers quoted in Appendix B carry claim identifiers
+from the research ledger; the derived JSON files in `data/` are the archived copies.
 
 ## Scope
 
@@ -35,7 +43,7 @@ marginal table. They are not a claim about any particular deployed system.
 
 ## Citation
 
-See CITATION.cff.
+See `CITATION.cff`. Archived version: Zenodo DOI added on release.
 
 ## License
 

@@ -1,0 +1,16 @@
+{
+  "design": "higher-order common-failure LP check",
+  "seed": 20261031,
+  "n_k3": 2000,
+  "n_k4": 1000,
+  "witness_epsilon": 0.01,
+  "k3": "compare closed form and atom LP for r=2; compute widths r=1 vs r=2",
+  "k4": "compute sharp widths r=1,2,3 by atom LP",
+  "null_witness": "uniform 16-atom law plus alternating signed measure; check all 1-3 order marginals unchanged",
+  "caveats": [
+    "population quantities; no sampling error",
+    "LP is exact for the atom problem",
+    "the closed form is only K=3, r=2",
+    "the null-vector witness is a proof check, not a finite-sample result"
+  ]
+}

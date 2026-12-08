@@ -1,0 +1,12 @@
+{
+  "design": "K=10 two-moment sharp-interval benchmark for P_K",
+  "q": 0.2,
+  "s": 0.08,
+  "K": 10,
+  "grid_n": 20001,
+  "caveats": [
+    "One constructed moment pair; not a general theorem.",
+    "The grid LP is a discretized approximation, not a proof of continuous optimality.",
+    "The two-point laws are candidate extremals; exact equality with the grid LP is evidence, not proof."
+  ]
+}

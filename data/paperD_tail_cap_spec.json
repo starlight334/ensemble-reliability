@@ -1,0 +1,9 @@
+{
+  "description": "Tail-cap check parameters: q, s, t, beta, K, grid size",
+  "q": 0.2,
+  "s": 0.08,
+  "t": 0.3,
+  "beta": 0.05,
+  "K": 10,
+  "grid_n": 20001
+}

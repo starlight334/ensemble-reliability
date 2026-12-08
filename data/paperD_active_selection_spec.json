@@ -1,0 +1,16 @@
+{
+  "design": "K=4, r=2 active observation over order-3 marginals and the all-fail event",
+  "K": 4,
+  "r": 2,
+  "seed": 1,
+  "alpha": 1.0,
+  "costs": {
+    "triple": 1.0,
+    "all_fail": 2.0
+  },
+  "caveats": [
+    "One random atom law; numerical illustration, not a theorem.",
+    "Costs are illustrative; changing them can change the ranking.",
+    "The all-fail observation directly identifies p_[K] but costs 2 in this illustration."
+  ]
+}

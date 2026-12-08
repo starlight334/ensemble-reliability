@@ -1,0 +1,14 @@
+{
+  "design": "Stress-test the two-point two-moment extremal formulas against a discretized LP over [0,1].",
+  "K_values": [3, 4, 5, 6, 8, 10],
+  "n_cases": 40,
+  "seed": 20261031,
+  "grid_n": 2001,
+  "q_range": [0.05, 0.5],
+  "tolerance": 0.0005,
+  "caveats": [
+    "Discretized LP is a numerical check, not a proof.",
+    "Random (q,s) pairs are drawn with q^2 <= s <= q; not exhaustive.",
+    "A failure beyond the grid tolerance would falsify the two-point formula as a general sharp bound."
+  ]
+}

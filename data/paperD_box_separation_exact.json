@@ -1,0 +1,48 @@
+{
+  "alpha": 0.05,
+  "rule": "n_hat*d ~ Binomial(n,d); q_lo>s_hi iff K > sqrt(2*n*log(4/alpha))",
+  "rows": [
+    {
+      "d": 0.12,
+      "beta": 0.05,
+      "n": 840,
+      "k_threshold": 86,
+      "separation_probability": 0.9503871683460197
+    },
+    {
+      "d": 0.12,
+      "beta": 0.01,
+      "n": 943,
+      "k_threshold": 91,
+      "separation_probability": 0.9900801542446289
+    },
+    {
+      "d": 0.15,
+      "beta": 0.05,
+      "n": 555,
+      "k_threshold": 70,
+      "separation_probability": 0.951558232646898
+    },
+    {
+      "d": 0.15,
+      "beta": 0.01,
+      "n": 633,
+      "k_threshold": 75,
+      "separation_probability": 0.9902879347323428
+    },
+    {
+      "d": 0.17,
+      "beta": 0.05,
+      "n": 437,
+      "k_threshold": 62,
+      "separation_probability": 0.9509865274866843
+    },
+    {
+      "d": 0.17,
+      "beta": 0.01,
+      "n": 497,
+      "k_threshold": 66,
+      "separation_probability": 0.9900761025897008
+    }
+  ]
+}

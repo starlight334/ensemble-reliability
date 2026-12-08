@@ -1,0 +1,11 @@
+{
+  "design": "Two-moment tail ambiguity: two three-atom laws with identical mean and second moment but different high-order all-fail probability",
+  "q": 0.2,
+  "s": 0.08,
+  "a_values": [0.3, 0.35],
+  "K": 10,
+  "caveats": [
+    "Three-atom laws are constructed, not fitted.",
+    "The example shows two moments do not determine the tail; it is not an empirical estimate."
+  ]
+}

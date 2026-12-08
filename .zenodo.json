@@ -1,0 +1,38 @@
+{
+  "title": "The Cost of Certifying Ensemble Reliability under Dependent Failures",
+  "description": "<p>What can a report of low-order failure statistics certify about the probability that every member of an ensemble fails on the same case? This paper treats that all-fail probability as a partial-identification object. The sharp bounds are two linear programs over the joint error atoms, with closed forms for marginal-only observations and for three models with pairwise statistics. We prove that observing every proper marginal still leaves a non-trivial interval, and that at order K-1 only the top event has positive value of information. Under an exchangeable latent-failure model the target becomes a truncated moment problem: one moment gives q^K &lt;= P_K &lt;= q, two moments give a sharp interval with an explicit Hermite-majorant proof, and a tail-mass cap has three-point extremal laws. We then separate two deployment targets: a floor certificate needs one moment once a support gap is assumed, while exact model selection is maximally expensive, since every candidate marginal is necessary even for adaptive policies, and a permutation symmetry reduces the count to the number of orbits. A total-variation shift moves each source endpoint by at most delta, so the interval width grows by at most 2 delta and the source-upper-bound rule is 2 delta-optimal. A finite-sample layer converts the identification interval into one that covers with probability at least 1 - alpha. The results give a cost ladder from one moment to all candidate marginals.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Liu, Xiaoan",
+      "orcid": "0009-0009-2516-7476",
+      "affiliation": "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
+    },
+    {
+      "name": "Xu, Yuemin",
+      "orcid": "0009-0000-3779-1772",
+      "affiliation": "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.1.0",
+  "language": "eng",
+  "keywords": [
+    "ensemble reliability",
+    "dependent failures",
+    "partial identification",
+    "tail geometry",
+    "model selection",
+    "adaptive certification",
+    "distribution shift"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/starlight334/ensemble-reliability",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

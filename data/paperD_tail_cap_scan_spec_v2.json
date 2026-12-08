@@ -1,0 +1,12 @@
+{
+  "description": "Stress test of the tail-cap support conjecture: 3-point {a,t,1} scan vs discretized LP with P(Q>t)<=beta (finer m1 scan)",
+  "seed": 20261031,
+  "n_cases": 120,
+  "grid_n": 2001,
+  "scan_n": 20001,
+  "K": 10,
+  "q_range": [0.1, 0.4],
+  "t_range": [0.15, 0.9],
+  "beta_range": [0.0, 1.0],
+  "note": "Constraint is P(Q>t)<=beta so mass at t is allowed; this is the supremum version of P(Q>=t)<=beta. Finer m1 grid avoids missing the unconstrained optimum."
+}

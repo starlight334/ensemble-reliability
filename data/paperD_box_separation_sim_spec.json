@@ -1,0 +1,9 @@
+{
+  "alpha": 0.05,
+  "law": {"q": 0.20, "s": 0.08, "K": 10},
+  "n_values": [450, 609, 800, 1000],
+  "reps": 4000,
+  "seed": 20261105,
+  "question": "Probability that Hoeffding q_lo exceeds s_hi, and mean box upper bound, around the half-width threshold n=609.",
+  "note": "Synthetic check of the finite-sample separation rule; not real duplicated-label data."
+}

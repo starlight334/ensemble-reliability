@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "analysis": "paperD_second_moment_value_exact",
+    "status": "theorem_check",
+    "K_values": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      20,
+      50
+    ],
+    "q_star_formula": "K^(-1/(K-1))",
+    "V_max_formula": "q_star * (1 - 1/K)",
+    "statement": "The two-moment interval is contained in [q^K, q]; its width reduction is at most q - q^K, attained at s=q^2 and s=q. Maximizing q - q^K gives q_star = K^(-1/(K-1)) and V_max = q_star(1-1/K).",
+    "caveat": "Exact algebra; no data."
+  },
+  "rows": [
+    {
+      "K": 2,
+      "q_star": 0.5,
+      "V_max": 0.25,
+      "boundary_low": 0.25,
+      "boundary_high": 0.5
+    },
+    {
+      "K": 3,
+      "q_star": 0.5773502691896257,
+      "V_max": 0.3849001794597505,
+      "boundary_low": 0.19245008972987523,
+      "boundary_high": 0.5773502691896257
+    },
+    {
+      "K": 4,
+      "q_star": 0.6299605249474366,
+      "V_max": 0.4724703937105774,
+      "boundary_low": 0.15749013123685915,
+      "boundary_high": 0.6299605249474366
+    },
+    {
+      "K": 5,
+      "q_star": 0.668740304976422,
+      "V_max": 0.5349922439811376,
+      "boundary_low": 0.13374806099528438,
+      "boundary_high": 0.668740304976422
+    },
+    {
+      "K": 10,
+      "q_star": 0.7742636826811271,
+      "V_max": 0.6968373144130143,
+      "boundary_low": 0.07742636826811275,
+      "boundary_high": 0.7742636826811271
+    },
+    {
+      "K": 20,
+      "q_star": 0.8541314966877566,
+      "V_max": 0.8114249218533687,
+      "boundary_low": 0.04270657483438784,
+      "boundary_high": 0.8541314966877566
+    },
+    {
+      "K": 50,
+      "q_star": 0.9232666380908421,
+      "V_max": 0.9048013053290251,
+      "boundary_low": 0.018465332761816902,
+      "boundary_high": 0.9232666380908421
+    }
+  ]
+}

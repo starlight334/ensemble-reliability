@@ -1,0 +1,12 @@
+{
+  "experiment": "paperD_s_band_simulation_clopper_pearson",
+  "purpose": "Compare the duplicated-label outer band with an exact Clopper-Pearson interval for s.",
+  "K": 10,
+  "q": 0.2,
+  "s": 0.08,
+  "alpha": 0.05,
+  "n_grid": [25, 50, 100, 200, 1000],
+  "reps": 400,
+  "seed": 20261104,
+  "note": "Synthetic null check, not real data. q is known; s is estimated from n duplicated cases. Clopper-Pearson is used for s instead of Hoeffding."
+}

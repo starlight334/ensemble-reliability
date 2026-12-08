@@ -1,0 +1,10 @@
+{
+  "alpha": 0.05,
+  "examples": [
+    {"q": 0.20, "s": 0.08},
+    {"q": 0.50, "s": 0.35},
+    {"q": 0.75, "s": 0.58}
+  ],
+  "rule": "Sufficient sample size for q_lo > s_hi under independent Hoeffding intervals at alpha/2 each: n > 2*log(4/alpha)/(q-s)^2.",
+  "note": "Descriptive arithmetic, no data."
+}

@@ -1,0 +1,11 @@
+{
+  "theorem": "Theorem 9.2 (single-marginal selection non-identifiability)",
+  "seed": 20261031,
+  "trials_per_cell": 25,
+  "K_min": 4,
+  "K_max": 8,
+  "delta": 0.3,
+  "epsilon": 0.05,
+  "construction": "a0 = delta at U + (1-delta) at A; a1 = delta at U + (1-delta-epsilon) at A + epsilon at S, with A = S cap T.",
+  "note": "Numerical sanity check of the algebra in the theorem proof; not a substitute for the proof."
+}

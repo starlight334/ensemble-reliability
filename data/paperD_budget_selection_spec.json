@@ -1,0 +1,20 @@
+{
+  "design": "K=4, r=2 budgeted possibly-optimal set: exact LP vs interval relaxation",
+  "K": 4,
+  "r": 2,
+  "seed": 1,
+  "tolerance": 1e-08,
+  "costs": {
+    "(0, 1, 2)": 2.0,
+    "(0, 1, 3)": 1.0,
+    "(0, 2, 3)": 1.0,
+    "(1, 2, 3)": 1.0
+  },
+  "budgets": [1.5, 3.0],
+  "input_selection": "04_theory_advance/PAPER_D_DATA/paperD_selection_check.json",
+  "caveats": [
+    "One random atom law; numerical illustration, not a theorem.",
+    "Costs are illustrative; the budget changes the comparison set, not the observed marginals.",
+    "The budgeted candidate set is not necessarily a subset of the unconstrained candidate set."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "spec": {
+    "analysis": "paperD_evidence_procurement",
+    "status": "numerical_synthesis",
+    "K": 10,
+    "alpha": 0.05,
+    "q_values": [
+      0.2,
+      0.5,
+      0.75
+    ],
+    "threshold_rule": "tau = q / 10",
+    "one_moment_lower": "q^K",
+    "two_moment_lower": "s^(K-1)/q^(K-2)",
+    "validation_budget": "n = log(8/alpha) / (2 (tau - lower)^2)",
+    "s_grid": {
+      "num": 401
+    },
+    "assumption": "s is structurally known or independently measured; if s must be estimated from the same validation labels, the sharp interval is a plug-in object and the budget saving is not claimed.",
+    "caveat": "Illustrative synthesis of Paper D Corollary 10.2 and Paper E Corollary 4.1; no new data."
+  },
+  "rows": [
+    {
+      "q": 0.2,
+      "tau": 0.02,
+      "one_moment_lower": 1.0240000000000006e-07,
+      "one_moment_budget": 6344.032231766031,
+      "s_lower": 0.04000000000000001,
+      "s_upper": 0.2,
+      "s_cert": 0.1552,
+      "n2_at_s_cert": 0.0,
+      "labels_saved": 6344.032231766031
+    },
+    {
+      "q": 0.5,
+      "tau": 0.05,
+      "one_moment_lower": 0.0009765625,
+      "one_moment_budget": 1055.8771802198823,
+      "s_lower": 0.25,
+      "s_upper": 0.5,
+      "s_cert": 0.3875,
+      "n2_at_s_cert": 0.0,
+      "labels_saved": 1055.8771802198823
+    },
+    {
+      "q": 0.75,
+      "tau": 0.075,
+      "one_moment_lower": 0.056313514709472656,
+      "one_moment_budget": 7267.175999803348,
+      "s_lower": 0.5625,
+      "s_upper": 0.75,
+      "s_cert": 0.58078125,
+      "n2_at_s_cert": 0.0,
+      "labels_saved": 7267.175999803348
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "design": "K=4, r=2: exact possibly-optimal triple set vs interval relaxation",
+  "K": 4,
+  "r": 2,
+  "seed": 1,
+  "alpha": 1.0,
+  "tolerance": 1e-08,
+  "caveats": [
+    "One random atom law; numerical illustration, not a theorem.",
+    "Candidates are all size-3 subsets; no budget/cost constraint."
+  ]
+}
