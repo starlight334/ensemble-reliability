@@ -2,6 +2,8 @@
 
 Code and data for *The Cost of Certifying Ensemble Reliability under Dependent Failures*.
 
+Archived version: **10.5281/zenodo.24979474** — https://zenodo.org/records/24979474 (concept DOI 10.5281/zenodo.24979473, always resolves to the latest version).
+
 The paper asks what a report of low-order failure statistics can certify about the
 probability that every member of an ensemble fails on the same case, and what the
 certification costs. The sharp bounds are linear programs over the joint error atoms;
@@ -43,7 +45,7 @@ marginal table. They are not a claim about any particular deployed system.
 
 ## Citation
 
-See `CITATION.cff`. Archived version: Zenodo DOI added on release.
+See `CITATION.cff`. Archived version: https://doi.org/10.5281/zenodo.24979474 
 
 ## License
 
